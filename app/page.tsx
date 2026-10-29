@@ -16,7 +16,7 @@ const Page = async () => {
 
   return (
     <main>
-      <h1>Lets Go Boy! Devesh OP</h1>
+      <h1>Top Companions</h1>
       <section className="home-section">
         {companions.map((companion) => (
           <CompanionCard
